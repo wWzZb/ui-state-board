@@ -9,7 +9,7 @@
 
 画布负责评审和交付。它加载同一份前端代码，把不同状态按页面分组，方便跳转、操作和检查元素。点「复制组件 ID」，就能把具体元素的位置连同修改意见发给 AI。
 
-**[在线体验映室画布](https://wwzzb.github.io/ui-state-board/board/)** · 打开即能浏览 22 个状态，试用左侧目录和「复制组件 ID」。
+**[在线示例](https://wwzzb.github.io/ui-state-board/)** · [畅由积分兑换画布](https://wwzzb.github.io/ui-state-board/charging/board/)有 6 个状态，[映室画布](https://wwzzb.github.io/ui-state-board/yingshi/board/)有 22 个状态。
 
 ## 安装
 
@@ -29,7 +29,13 @@ npx skills add wWzZb/ui-state-board -a codex -g
 
 > 用 $ui-state-board 把这个项目的生成页、支付弹窗和结果页接进评审画布。手机视口用 390 × 844，复用现有前端，完成后打开浏览器。
 
-## 实际用例 · 映室
+## 实际用例
+
+### 畅由积分兑换
+
+以手机号绑定页为参考统一 6 个状态的主题。画布涵盖绑定、短信验证、兑换确认、扫码提示和成功明细。[打开状态画布](https://wwzzb.github.io/ui-state-board/charging/board/) · [操作演示原型](https://wwzzb.github.io/ui-state-board/charging/)
+
+### 映室
 
 映室是一个图片生成网页的本地演示。以前的评审稿里有 22 张状态图。这次把**同样的 22 个状态**接到画布里，覆盖创作、登录与支付、出图、作品和电脑适配。移动端画框使用 **390 × 844**，桌面端使用 **1280 × 844**。每个画框读取自己的演示数据，试用一个状态时，其他画框的草稿和余额不会跟着改变。
 
@@ -59,14 +65,14 @@ npx skills add wWzZb/ui-state-board -a codex -g
 ```json
 {
   "title": "映室 · UI 状态画布",
-  "prototypeSrc": "../studio.html",
+  "prototypeSrc": "../",
   "groups": [
     {
       "name": "创作",
       "viewport": { "width": 390, "height": 844 },
       "states": [
-        { "name": "访客首页", "src": "../studio.html?review=guest" },
-        { "name": "已添加参考图", "src": "../studio.html?review=reference-added" }
+        { "name": "访客首页", "src": "../?review=guest" },
+        { "name": "已添加参考图", "src": "../?review=reference-added" }
       ]
     }
   ]

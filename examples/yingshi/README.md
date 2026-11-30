@@ -8,13 +8,11 @@
 克隆仓库后，在仓库根目录执行：
 
 ```sh
-mkdir -p examples/yingshi/board
-cp skills/ui-state-board/assets/canvas/index.html skills/ui-state-board/assets/canvas/canvas.css skills/ui-state-board/assets/canvas/canvas.js examples/yingshi/board/
-cp examples/yingshi/board.json examples/yingshi/board/board.json
-python3 -m http.server 1104 --bind 127.0.0.1 --directory examples/yingshi
+sh examples/build-site.sh
+python3 -m http.server 1104 --bind 127.0.0.1 --directory _site
 ```
 
-打开 [映室画布](http://127.0.0.1:1104/board/)，在左侧目录切换状态。点顶部「单独打开原型」可在新标签页打开 [映室原型](http://127.0.0.1:1104/studio.html)。如果本机的 1104 端口已被占用，启动命令和浏览器地址可使用另一个空闲端口。
+从 [在线示例目录](http://127.0.0.1:1104/) 打开 [映室画布](http://127.0.0.1:1104/yingshi/board/)，在左侧切换状态。点顶部「单独打开原型」可在新标签页打开 [映室原型](http://127.0.0.1:1104/yingshi/)。畅由积分兑换示例也由这个服务提供。如果 1104 端口已被其他服务占用，启动命令和浏览器地址可使用另一个空闲端口。
 
 ## 查看代码
 

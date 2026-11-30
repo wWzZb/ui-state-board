@@ -10,19 +10,19 @@
       "states": [
         {
           "name": "访客首页",
-          "src": "../studio.html?review=guest"
+          "src": "../?review=guest"
         },
         {
           "name": "已添加参考图",
-          "src": "../studio.html?review=reference-added"
+          "src": "../?review=reference-added"
         },
         {
           "name": "参考图上传失败",
-          "src": "../studio.html?review=reference-error"
+          "src": "../?review=reference-error"
         },
         {
           "name": "缺少提示词",
-          "src": "../studio.html?review=prompt-required"
+          "src": "../?review=prompt-required"
         }
       ]
     },
@@ -35,31 +35,31 @@
       "states": [
         {
           "name": "登录邮箱",
-          "src": "../studio.html?review=login"
+          "src": "../?review=login"
         },
         {
           "name": "输入验证码",
-          "src": "../studio.html?review=code"
+          "src": "../?review=code"
         },
         {
           "name": "余额不足与购买套餐",
-          "src": "../studio.html?review=buy"
+          "src": "../?review=buy"
         },
         {
           "name": "微信支付待确认",
-          "src": "../studio.html?review=payment-waiting"
+          "src": "../?review=payment-waiting"
         },
         {
           "name": "支付已取消",
-          "src": "../studio.html?review=payment-canceled"
+          "src": "../?review=payment-canceled"
         },
         {
           "name": "支付失败",
-          "src": "../studio.html?review=payment-failed"
+          "src": "../?review=payment-failed"
         },
         {
           "name": "支付成功",
-          "src": "../studio.html?review=payment-succeeded"
+          "src": "../?review=payment-succeeded"
         }
       ]
     },
@@ -72,27 +72,27 @@
       "states": [
         {
           "name": "正在生成",
-          "src": "../studio.html?review=running"
+          "src": "../?review=running"
         },
         {
           "name": "网络中断待确认",
-          "src": "../studio.html?review=unknown"
+          "src": "../?review=unknown"
         },
         {
           "name": "生成成功",
-          "src": "../studio.html?review=done"
+          "src": "../?review=done"
         },
         {
           "name": "生成失败返还张数",
-          "src": "../studio.html?review=failed"
+          "src": "../?review=failed"
         },
         {
           "name": "审核未通过",
-          "src": "../studio.html?review=blocked"
+          "src": "../?review=blocked"
         },
         {
           "name": "确认重新生成",
-          "src": "../studio.html?review=again"
+          "src": "../?review=again"
         }
       ]
     },
@@ -105,15 +105,15 @@
       "states": [
         {
           "name": "作品为空",
-          "src": "../studio.html?review=library-empty"
+          "src": "../?review=library-empty"
         },
         {
           "name": "我的作品",
-          "src": "../studio.html?review=library"
+          "src": "../?review=library"
         },
         {
           "name": "作品详情",
-          "src": "../studio.html?review=detail"
+          "src": "../?review=detail"
         }
       ]
     },
@@ -126,14 +126,14 @@
       "states": [
         {
           "name": "桌面生成页",
-          "src": "../studio.html?review=guest"
+          "src": "../?review=guest"
         },
         {
           "name": "桌面生成结果",
-          "src": "../studio.html?review=done"
+          "src": "../?review=done"
         }
       ]
     }
   ],
-  "prototypeSrc": "../studio.html"
+  "prototypeSrc": "../"
 }
